@@ -55,15 +55,58 @@ btndecr.addEventListener("click", () => {
     currentValue--;
     counter.innerHTML = currentValue;
 
+    // Midabka iyo fariimaha markasta oo hoos loo dhigo
     if (currentValue === 10) {
       counter.style.color = "red";
-      message.style.display = "block"; 
+      message.style.display = "block";
+      message2.style.display = "none";
+      message3.style.display = "none";
+      message4.style.display = "none";
+    } else if (currentValue === 20) {
+      counter.style.color = "yellow";
+      message.style.display = "none";
+      message2.style.display = "block";
+      message3.style.display = "none";
+      message4.style.display = "none";
+    } else if (currentValue === 30) {
+      counter.style.color = "green";
+      message.style.display = "none";
+      message2.style.display = "none";
+      message3.style.display = "block";
+      message4.style.display = "none";
+    } else if (currentValue === 40) {
+      counter.style.color = "blue";
+      message.style.display = "none";
+      message2.style.display = "none";
+      message3.style.display = "none";
+      message4.style.display = "block";
     } else {
       counter.style.color = "black";
-     
+      message.style.display = "none";
+      message2.style.display = "none";
+      message3.style.display = "none";
+      message4.style.display = "none";
     }
   }
 });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 btnrest.addEventListener("click", () => {
